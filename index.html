@@ -115,5 +115,38 @@ const zunoSupabase = window.supabase.createClient(
   ZUNO_SUPABASE_KEY
 );
 </script>
+<section style="padding:30px 5%;max-width:500px;margin:auto">
+<h2>Join ZUNO</h2>
+<p>Create an account or log in.</p>
+
+<input id="email" type="email" placeholder="Your email"
+style="width:100%;padding:14px;margin:8px 0">
+
+<input id="password" type="password" placeholder="Password"
+style="width:100%;padding:14px;margin:8px 0">
+
+<button onclick="signup()">Create account</button>
+<button onclick="login()">Log in</button>
+
+<p id="message"></p>
+</section>
+
+<script>
+async function signup(){
+ const email=document.getElementById('email').value;
+ const password=document.getElementById('password').value;
+ const {error}=await zunoSupabase.auth.signUp({email,password});
+ document.getElementById('message').textContent=
+ error ? error.message : 'Check your email to confirm your account.';
+}
+
+async function login(){
+ const email=document.getElementById('email').value;
+ const password=document.getElementById('password').value;
+ const {error}=await zunoSupabase.auth.signInWithPassword({email,password});
+ document.getElementById('message').textContent=
+ error ? error.message : 'Welcome back to ZUNO!';
+}
+</script>
 </body>
 </html>
