@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101828">
+  <meta name="description" content="Discover businesses, useful digital tools and learning resources in one place.">
+  <title>ZUNO — One place for what you need</title>
+  <style>
+    :root{--ink:#101828;--muted:#667085;--blue:#315efb;--pale:#f4f7ff;--line:#e6eaf2;--white:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-size:25px;font-weight:900;letter-spacing:1px}.brand span{color:var(--blue)}
+    nav{display:flex;gap:22px;color:#475467;font-size:14px}nav a:hover{color:var(--blue)}
+    .button{display:inline-block;background:var(--blue);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
+    .hero{background:linear-gradient(135deg,#f3f6ff,#fff 60%,#eef2ff);padding:76px 0 64px}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
+    .eyebrow{color:var(--blue);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px}
+    h1{font-size:clamp(38px,6vw,62px);line-height:1.06;margin:14px 0 18px;letter-spacing:-2px}
+    .lead{font-size:18px;color:var(--muted);max-width:600px}
+    .search{display:flex;gap:8px;background:#fff;padding:8px;border:1px solid var(--line);border-radius:14px;max-width:570px;margin-top:28px;box-shadow:0 10px 35px #1822300d}
+    .search input{flex:1;min-width:0;border:0;outline:0;padding:10px;font-size:15px}
+    .visual{background:var(--ink);color:#fff;border-radius:24px;padding:26px;box-shadow:0 22px 50px #10182826}
+    .visual h3{font-size:20px;margin:0 0 16px}.tile-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .tile{background:#ffffff14;border:1px solid #ffffff20;border-radius:14px;padding:17px}.tile b{display:block;font-size:16px}.tile small{color:#cbd5e1}
+    section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}
+    h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff}
+    .icon{width:44px;height:44px;border-radius:12px;background:var(--pale);display:grid;place-items:center;font-size:22px;margin-bottom:15px}
+    .card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .how{background:#f8f9fc}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:15px}
+    .number{font-weight:900;color:var(--blue);font-size:13px}
+    .notice{margin-top:22px;background:#fff8e8;border:1px solid #f5dfaa;color:#795b16;padding:13px 15px;border-radius:12px;font-size:13px}
+    footer{background:var(--ink);color:#fff;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#cbd5e1}
+    @media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:480px){.hero{padding:54px 0}.cards,.steps{grid-template-columns:1fr}.search{flex-direction:column}.search .button{width:100%}.section-head{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">ZU<span>NO</span></a>
+    <nav><a href="#market">Marketplace</a><a href="#tools">Digital tools</a><a href="#learn">Learning</a><a href="#about">About</a></nav>
+    <a class="button" href="#join">Get started</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">A new digital hub</div>
+        <h1>Discover. Learn.<br>Get things done.</h1>
+        <p class="lead">A simple place to discover businesses, find useful digital tools and explore learning resources.</p>
+        <form class="search" onsubmit="event.preventDefault(); document.getElementById('search-note').textContent='Search is a preview right now. Marketplace listings will be enabled in the next build.';">
+          <input aria-label="Search" placeholder="What are you looking for?">
+          <button class="button" type="submit">Search</button>
+        </form>
+        <p id="search-note" class="sub" aria-live="polite" style="font-size:13px;margin-top:9px"></p>
+      </div>
+      <div class="visual">
+        <h3>Explore ZUNO</h3>
+        <div class="tile-grid">
+          <div class="tile"><b>Marketplace</b><small>Find services and businesses</small></div>
+          <div class="tile"><b>Business</b><small>Help people discover you</small></div>
+          <div class="tile"><b>Digital tools</b><small>Useful everyday utilities</small></div>
+          <div class="tile"><b>Learning</b><small>Practise and build skills</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="market">
+    <div class="wrap">
+      <div class="section-head"><div><h2>One hub, many possibilities</h2><p class="sub">The first version will grow one useful feature at a time.</p></div></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🛍️</div><h3>Marketplace</h3><p>Discover products, local services and independent businesses.</p></article>
+        <article class="card"><div class="icon">🏪</div><h3>Business directory</h3><p>Give businesses a place to introduce their services and contact details.</p></article>
+        <article class="card" id="tools"><div class="icon">🧰</div><h3>Digital tools</h3><p>Simple tools for images, documents, text and everyday tasks.</p></article>
+        <article class="card" id="learn"><div class="icon">📚</div><h3>Learning centre</h3><p>Practice quizzes and explore helpful educational resources.</p></article>
+      </div>
+      <div class="notice">Early preview: ZUNO is a working project name, not a confirmed legally available brand. Search, accounts, listings, payments and subscriptions are not active yet.</div>
+    </div>
+  </section>
+  <section class="how" id="about">
+    <div class="wrap">
+      <h2>Built in clear steps</h2><p class="sub" style="margin-bottom:24px">We will start small, test with real users and improve based on what they need.</p>
+      <div class="steps">
+        <div class="step"><div class="number">STEP 01</div><h3>Launch the foundation</h3><p class="sub">A mobile-friendly website with clear sections and a way to collect feedback.</p></div>
+        <div class="step"><div class="number">STEP 02</div><h3>Add useful features</h3><p class="sub">Build business listings and a first set of digital tools.</p></div>
+        <div class="step"><div class="number">STEP 03</div><h3>Grow carefully</h3><p class="sub">Add accounts, learning features and an installable app experience.</p></div>
+      </div>
+    </div>
+  </section>
+  <section id="join">
+    <div class="wrap" style="text-align:center">
+      <h2>Help shape the first version</h2>
+      <p class="sub" style="max-width:620px;margin:0 auto 20px">Have an idea for a feature? Tell us what would make this hub useful to you.</p>
+      <a class="button" href="mailto:hello@example.com?subject=ZUNO%20feedback">Send feedback</a>
+      <p class="sub" style="font-size:12px;margin-top:12px">Demo contact address — replace it with a project email before publishing.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand">ZU<span>NO</span></div><small>One place for what you need.</small></div><small>© 2026 ZUNO project. Early preview.</small></div></footer>
+</body>
+</html>
