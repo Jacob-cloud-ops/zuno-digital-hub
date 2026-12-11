@@ -103,5 +103,17 @@
   </section>
 </main>
 <footer><div class="wrap foot"><div><div class="brand">ZU<span>NO</span></div><small>One place for what you need.</small></div><small>© 2026 ZUNO project. Early preview.</small></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const ZUNO_SUPABASE_URL = 'https://rlyehakahsbwdzzouqwq.supabase.co';
+
+const ZUNO_SUPABASE_KEY = 'sb_publishable_H4Jdk8bn6jWIiBocd4JbPA_FSwj3SCV';
+
+const zunoSupabase = window.supabase.createClient(
+  ZUNO_SUPABASE_URL,
+  ZUNO_SUPABASE_KEY
+);
+</script>
 </body>
 </html>
