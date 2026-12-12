@@ -1,152 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101828">
-  <meta name="description" content="Discover businesses, useful digital tools and learning resources in one place.">
-  <title>ZUNO — One place for what you need</title>
-  <style>
-    :root{--ink:#101828;--muted:#667085;--blue:#315efb;--pale:#f4f7ff;--line:#e6eaf2;--white:#fff}
-    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-    header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
-    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .brand{font-size:25px;font-weight:900;letter-spacing:1px}.brand span{color:var(--blue)}
-    nav{display:flex;gap:22px;color:#475467;font-size:14px}nav a:hover{color:var(--blue)}
-    .button{display:inline-block;background:var(--blue);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;border:0;cursor:pointer}
-    .hero{background:linear-gradient(135deg,#f3f6ff,#fff 60%,#eef2ff);padding:76px 0 64px}
-    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:38px;align-items:center}
-    .eyebrow{color:var(--blue);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.5px}
-    h1{font-size:clamp(38px,6vw,62px);line-height:1.06;margin:14px 0 18px;letter-spacing:-2px}
-    .lead{font-size:18px;color:var(--muted);max-width:600px}
-    .search{display:flex;gap:8px;background:#fff;padding:8px;border:1px solid var(--line);border-radius:14px;max-width:570px;margin-top:28px;box-shadow:0 10px 35px #1822300d}
-    .search input{flex:1;min-width:0;border:0;outline:0;padding:10px;font-size:15px}
-    .visual{background:var(--ink);color:#fff;border-radius:24px;padding:26px;box-shadow:0 22px 50px #10182826}
-    .visual h3{font-size:20px;margin:0 0 16px}.tile-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-    .tile{background:#ffffff14;border:1px solid #ffffff20;border-radius:14px;padding:17px}.tile b{display:block;font-size:16px}.tile small{color:#cbd5e1}
-    section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}
-    h2{font-size:30px;margin:0 0 8px}.sub{color:var(--muted);margin:0}
-    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-    .card{border:1px solid var(--line);border-radius:16px;padding:22px;background:#fff}
-    .icon{width:44px;height:44px;border-radius:12px;background:var(--pale);display:grid;place-items:center;font-size:22px;margin-bottom:15px}
-    .card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}
-    .how{background:#f8f9fc}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:15px}
-    .number{font-weight:900;color:var(--blue);font-size:13px}
-    .notice{margin-top:22px;background:#fff8e8;border:1px solid #f5dfaa;color:#795b16;padding:13px 15px;border-radius:12px;font-size:13px}
-    footer{background:var(--ink);color:#fff;padding:34px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot small{color:#cbd5e1}
-    @media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:480px){.hero{padding:54px 0}.cards,.steps{grid-template-columns:1fr}.search{flex-direction:column}.search .button{width:100%}.section-head{display:block}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102a43">
+<title>ZUNO — Everything Digital. One Destination.</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--green:#16a36a;--ink:#172b4d;--muted:#62748a;--bg:#f4f7fb;--line:#e4eaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}a{color:inherit;text-decoration:none}
+.top{background:var(--navy);color:white;padding:9px 5%;display:flex;justify-content:space-between;font-size:13px}header{background:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 14px #102a4310}.nav{max-width:1120px;margin:auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.brand{font-size:27px;font-weight:900;color:var(--navy);letter-spacing:1px}.brand span{color:var(--green)}.links{display:flex;gap:17px;flex-wrap:wrap;font-size:14px;font-weight:bold}
+.btn{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--green);color:white;font-weight:bold}.secondary{background:#eaf2fa;color:var(--navy)}.hero{background:linear-gradient(120deg,var(--navy),var(--blue));color:white;padding:60px 20px}.heroIn{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}.eyebrow{color:#a8f0d0;font-weight:bold;letter-spacing:1px;text-transform:uppercase;font-size:12px}h1{font-size:clamp(36px,6vw,58px);line-height:1.08;margin:12px 0}.hero p{color:#e4edf7;max-width:620px}.heroBox{background:#ffffff1c;border:1px solid #ffffff44;border-radius:18px;padding:24px}.search{display:flex;gap:8px;background:white;padding:8px;border-radius:12px;max-width:620px;margin-top:20px}.search input{border:0;outline:0;min-width:0;flex:1;padding:9px;color:var(--ink)}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}.section{padding:48px 0}.head{margin-bottom:20px}h2{margin:0;color:var(--navy);font-size:28px}.sub,.muted{color:var(--muted)}.grid,.listings{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card,.listing{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;box-shadow:0 8px 25px #102a4309}.icon{font-size:28px}.card h3,.listing h3{margin:8px 0;color:var(--navy)}.card p,.listing p{color:var(--muted)}.pill{display:inline-block;background:#eaf7f1;color:#087849;padding:4px 9px;border-radius:30px;font-size:12px;font-weight:bold}.price{font-size:20px;font-weight:bold}.form{display:grid;gap:12px}.field{display:grid;gap:5px}.field label{font-weight:bold;font-size:13px}.field input,.field select,.field textarea{width:100%;border:1px solid #d6e0ea;border-radius:9px;padding:11px;background:white}.field textarea{min-height:90px}.notice{background:#fff8e6;color:#76530a;border-radius:9px;padding:12px;font-size:13px}.status{font-size:13px;min-height:20px;margin-top:8px}.empty{grid-column:1/-1;text-align:center;padding:24px;background:white;border:1px dashed #cbd7e3;border-radius:12px;color:var(--muted)}.soft{background:#eaf2fa;border-radius:18px;padding:25px}.auth{max-width:520px}.actions{display:flex;gap:9px;flex-wrap:wrap}.hidden{display:none!important}.footer{background:var(--navy);color:#dbe7f2;padding:32px 20px;margin-top:25px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.small{font-size:12px;color:#aebfd0}
+@media(max-width:760px){.heroIn{grid-template-columns:1fr}.grid,.listings{grid-template-columns:repeat(2,1fr)}.links{gap:11px;font-size:12px}}@media(max-width:520px){.grid,.listings{grid-template-columns:1fr}.search{flex-direction:column}.search .btn{width:100%;text-align:center}.section{padding:36px 0}}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#">ZU<span>NO</span></a>
-    <nav><a href="#market">Marketplace</a><a href="#tools">Digital tools</a><a href="#learn">Learning</a><a href="#about">About</a></nav>
-    <a class="button" href="#join">Get started</a>
-  </div>
-</header>
-<main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">A new digital hub</div>
-        <h1>Discover. Learn.<br>Get things done.</h1>
-        <p class="lead">A simple place to discover businesses, find useful digital tools and explore learning resources.</p>
-        <form class="search" onsubmit="event.preventDefault(); document.getElementById('search-note').textContent='Search is a preview right now. Marketplace listings will be enabled in the next build.';">
-          <input aria-label="Search" placeholder="What are you looking for?">
-          <button class="button" type="submit">Search</button>
-        </form>
-        <p id="search-note" class="sub" aria-live="polite" style="font-size:13px;margin-top:9px"></p>
-      </div>
-      <div class="visual">
-        <h3>Explore ZUNO</h3>
-        <div class="tile-grid">
-          <div class="tile"><b>Marketplace</b><small>Find services and businesses</small></div>
-          <div class="tile"><b>Business</b><small>Help people discover you</small></div>
-          <div class="tile"><b>Digital tools</b><small>Useful everyday utilities</small></div>
-          <div class="tile"><b>Learning</b><small>Practise and build skills</small></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section id="market">
-    <div class="wrap">
-      <div class="section-head"><div><h2>One hub, many possibilities</h2><p class="sub">The first version will grow one useful feature at a time.</p></div></div>
-      <div class="cards">
-        <article class="card"><div class="icon">🛍️</div><h3>Marketplace</h3><p>Discover products, local services and independent businesses.</p></article>
-        <article class="card"><div class="icon">🏪</div><h3>Business directory</h3><p>Give businesses a place to introduce their services and contact details.</p></article>
-        <article class="card" id="tools"><div class="icon">🧰</div><h3>Digital tools</h3><p>Simple tools for images, documents, text and everyday tasks.</p></article>
-        <article class="card" id="learn"><div class="icon">📚</div><h3>Learning centre</h3><p>Practice quizzes and explore helpful educational resources.</p></article>
-      </div>
-      <div class="notice">Early preview: ZUNO is a working project name, not a confirmed legally available brand. Search, accounts, listings, payments and subscriptions are not active yet.</div>
-    </div>
-  </section>
-  <section class="how" id="about">
-    <div class="wrap">
-      <h2>Built in clear steps</h2><p class="sub" style="margin-bottom:24px">We will start small, test with real users and improve based on what they need.</p>
-      <div class="steps">
-        <div class="step"><div class="number">STEP 01</div><h3>Launch the foundation</h3><p class="sub">A mobile-friendly website with clear sections and a way to collect feedback.</p></div>
-        <div class="step"><div class="number">STEP 02</div><h3>Add useful features</h3><p class="sub">Build business listings and a first set of digital tools.</p></div>
-        <div class="step"><div class="number">STEP 03</div><h3>Grow carefully</h3><p class="sub">Add accounts, learning features and an installable app experience.</p></div>
-      </div>
-    </div>
-  </section>
-  <section id="join">
-    <div class="wrap" style="text-align:center">
-      <h2>Help shape the first version</h2>
-      <p class="sub" style="max-width:620px;margin:0 auto 20px">Have an idea for a feature? Tell us what would make this hub useful to you.</p>
-      <a class="button" href="mailto:hello@example.com?subject=ZUNO%20feedback">Send feedback</a>
-      <p class="sub" style="font-size:12px;margin-top:12px">Demo contact address — replace it with a project email before publishing.</p>
-    </div>
-  </section>
+<div class="top"><span>Welcome to ZUNO</span><span>Discover • Connect • Learn</span></div>
+<header><nav class="nav"><a class="brand" href="#home">ZU<span>NO</span></a><div class="links"><a href="#marketplace">Marketplace</a><a href="#businesses">Businesses</a><a href="#tools">Digital tools</a><a href="#learning">Learning</a><a href="#account">Account</a></div></nav></header>
+<main id="home">
+<section class="hero"><div class="heroIn"><div><div class="eyebrow">Everything digital. One destination.</div><h1>Find what you need.<br>Discover what’s next.</h1><p>ZUNO brings products, services, business discovery, useful digital tools and learning resources together in one simple place.</p><form class="search" id="searchForm"><input id="siteSearch" placeholder="Search products, services or businesses…" aria-label="Search ZUNO"><button class="btn">Search</button></form><div class="small">Search approved public listings on ZUNO.</div></div><div class="heroBox"><h3>Explore ZUNO</h3><p>🛍️ Products and services</p><p>🏪 Business discovery</p><p>🧰 Everyday digital tools</p><p>📚 Skills and learning</p></div></div></section>
+<section class="section"><div class="wrap"><div class="head"><h2>One hub, many possibilities</h2><p class="sub">Start with one useful feature at a time.</p></div><div class="grid">
+<a class="card" href="#marketplace"><div class="icon">🛍️</div><h3>Marketplace</h3><p>Discover products, local services and independent businesses.</p><span class="pill">Explore listings →</span></a>
+<a class="card" href="#businesses"><div class="icon">🏪</div><h3>Business directory</h3><p>Find businesses and see what they offer.</p><span class="pill">Discover businesses →</span></a>
+<a class="card" href="#tools"><div class="icon">🧰</div><h3>Digital tools</h3><p>Useful everyday utilities in one place.</p><span class="pill">Explore tools →</span></a></div></div></section>
+<section class="section" id="marketplace"><div class="wrap"><div class="head"><h2>🛍️ ZUNO Marketplace</h2><p class="sub">Browse approved products and services shared on ZUNO.</p><button class="btn" id="showForm">Add a listing</button></div>
+<div class="card hidden" id="formWrap"><h3>Create a marketplace listing</h3><div class="notice">Use a parent/guardian’s guidance before publishing. Do not include personal phone numbers, home addresses, passwords or private information. New listings are reviewed before appearing publicly.</div>
+<form id="listingForm" class="form"><div class="field"><label for="title">Listing title</label><input id="title" maxlength="80" required placeholder="e.g. Handmade greeting cards"></div><div class="field"><label for="category">Category</label><select id="category" required><option value="">Choose a category</option><option>Products</option><option>Services</option><option>Creative services</option><option>Education</option><option>Other</option></select></div><div class="field"><label for="price">Price (optional)</label><input id="price" maxlength="30" placeholder="e.g. ₦5,000"></div><div class="field"><label for="location">General area (optional)</label><input id="location" maxlength="60" placeholder="e.g. Osun State"></div><div class="field"><label for="description">Description</label><textarea id="description" maxlength="500" required placeholder="Describe what is offered. Do not add personal contact details."></textarea></div><div class="actions"><button class="btn" id="publishBtn">Submit for review</button><button class="btn secondary" type="button" id="cancelForm">Cancel</button></div><div class="status" id="listingStatus" aria-live="polite"></div></form></div>
+<div class="listings" id="marketListings"><div class="empty">Marketplace is loading…</div></div></div></section>
+<section class="section" id="businesses"><div class="wrap"><div class="head"><h2>🏪 Business directory</h2><p class="sub">Discover services and independent businesses.</p></div><div class="soft"><h3>Business listings on ZUNO</h3><p class="sub">Choose “Services” or “Creative services” when submitting a listing. Submissions remain private until reviewed and approved.</p><a class="btn" href="#marketplace">Explore marketplace</a></div></div></section>
+<section class="section" id="tools"><div class="wrap"><div class="head"><h2>🧰 Digital tools</h2><p class="sub">A growing collection of helpful utilities.</p></div><div class="grid"><article class="card"><div class="icon">🧮</div><h3>Quick calculator</h3><p>Open your device calculator for everyday calculations.</p><a class="btn secondary" href="https://www.google.com/search?q=calculator" target="_blank" rel="noopener">Open calculator</a></article><article class="card"><div class="icon">📝</div><h3>Notes</h3><p>Write and organize notes using a notes app on your device.</p><span class="pill">More tools coming</span></article><article class="card"><div class="icon">📅</div><h3>Planning</h3><p>Plan tasks, schoolwork and projects.</p><span class="pill">More tools coming</span></article></div></div></section>
+<section class="section" id="learning"><div class="wrap"><div class="head"><h2>📚 Learning centre</h2><p class="sub">Build useful skills one lesson at a time.</p></div><div class="grid"><article class="card"><div class="icon">🎨</div><h3>Creative skills</h3><p>Explore graphic design, visual communication and creative thinking.</p></article><article class="card"><div class="icon">💻</div><h3>Digital skills</h3><p>Learn website basics, technology and online safety.</p></article><article class="card"><div class="icon">📖</div><h3>Study resources</h3><p>Organize your learning and practise new topics.</p></article></div></div></section>
+<section class="section" id="account"><div class="wrap"><div class="head"><h2>👤 Your ZUNO account</h2><p class="sub">Sign in to submit a listing for review.</p></div><div class="card auth"><div id="signedOut"><form id="authForm" class="form"><div class="field"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div><div class="field"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></div><div class="actions"><button class="btn" type="button" id="loginBtn">Log in</button><button class="btn secondary" type="button" id="signupBtn">Create account</button></div></form></div><div id="signedIn" class="hidden"><h3>You’re signed in</h3><p id="userEmail" class="sub"></p><button class="btn secondary" id="logoutBtn">Log out</button></div><div class="status" id="authStatus" aria-live="polite"></div></div><p class="muted">Ask a parent or guardian to review service terms and supervise public business activity.</p></div></section>
 </main>
-<footer><div class="wrap foot"><div><div class="brand">ZU<span>NO</span></div><small>One place for what you need.</small></div><small>© 2026 ZUNO project. Early preview.</small></div></footer>
+<footer class="footer"><div class="foot"><div><div class="brand" style="color:white">ZU<span>NO</span></div><p>Everything Digital. One Destination.</p></div><div class="small">ZUNO is an early-stage platform. Listings are subject to review.<br>© <span id="year"></span> ZUNO. All rights reserved.</div></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
 <script>
-const ZUNO_SUPABASE_URL = 'https://rlyehakahsbwdzzouqwq.supabase.co';
-
-const ZUNO_SUPABASE_KEY = 'sb_publishable_H4Jdk8bn6jWIiBocd4JbPA_FSwj3SCV';
-
-const zunoSupabase = window.supabase.createClient(
-  ZUNO_SUPABASE_URL,
-  ZUNO_SUPABASE_KEY
-);
+// Paste your Supabase PUBLISHABLE KEY below. Never use a service_role/secret key here.
+const SUPABASE_URL="https://rlyehakahsbwdzzouqwq.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY="PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE";
+const TABLE="marketplace_listings";
+let db=null,user=null;
+const el=id=>document.getElementById(id);
+function msg(id,text,bad=false){el(id).textContent=text;el(id).style.color=bad?"#b42318":"#087849"}
+function escapeHTML(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function account(){if(!db)return;const {data,error}=await db.auth.getSession();if(error){msg("authStatus",error.message,true);return}user=data.session?.user||null;el("signedOut").classList.toggle("hidden",!!user);el("signedIn").classList.toggle("hidden",!user);el("userEmail").textContent=user?.email||""}
+async function signup(){const email=el("email").value.trim(),password=el("password").value;if(!email||password.length<8)return msg("authStatus","Enter a valid email and password of at least 8 characters.",true);el("signupBtn").disabled=true;const {data,error}=await db.auth.signUp({email,password});el("signupBtn").disabled=false;if(error)return msg("authStatus",error.message,true);if(data.session){msg("authStatus","Account created. You are signed in.");await account()}else msg("authStatus","Sign-up received. Check your email if email confirmation is enabled.")}
+async function login(){const email=el("email").value.trim(),password=el("password").value;if(!email||!password)return msg("authStatus","Enter your email and password.",true);el("loginBtn").disabled=true;const {error}=await db.auth.signInWithPassword({email,password});el("loginBtn").disabled=false;if(error)return msg("authStatus",error.message,true);msg("authStatus","Login successful.");await account()}
+async function logout(){const {error}=await db.auth.signOut();if(error)return msg("authStatus",error.message,true);msg("authStatus","You have logged out.");await account()}
+async function listings(query=""){if(!db)return;el("marketListings").innerHTML='<div class="empty">Loading approved listings…</div>';let q=db.from(TABLE).select("id,title,category,price,location,description,created_at").eq("status","approved").order("created_at",{ascending:false}).limit(60);if(query)q=q.or(`title.ilike.%${query}%,category.ilike.%${query}%,description.ilike.%${query}%`);const {data,error}=await q;if(error){el("marketListings").innerHTML='<div class="empty">Marketplace database setup is not complete. Please complete the Supabase setup instructions.</div>';return}if(!data?.length){el("marketListings").innerHTML='<div class="empty">No approved listings yet. Submitted listings appear after review.</div>';return}el("marketListings").innerHTML=data.map(x=>`<article class="listing"><span class="pill">${escapeHTML(x.category)}</span><h3>${escapeHTML(x.title)}</h3>${x.price?`<div class="price">${escapeHTML(x.price)}</div>`:""}<p>${escapeHTML(x.description)}</p><div class="muted">${x.location?escapeHTML(x.location):"Location not provided"}</div></article>`).join("")}
+async function submitListing(e){e.preventDefault();if(!user)return msg("listingStatus","Please log in before submitting a listing.",true);const row={user_id:user.id,title:el("title").value.trim(),category:el("category").value,price:el("price").value.trim()||null,location:el("location").value.trim()||null,description:el("description").value.trim(),status:"pending"};el("publishBtn").disabled=true;const {error}=await db.from(TABLE).insert(row);el("publishBtn").disabled=false;if(error)return msg("listingStatus","Could not submit: "+error.message,true);el("listingForm").reset();msg("listingStatus","Submitted for review. It becomes public only after an administrator approves it.")}
+el("year").textContent=new Date().getFullYear();
+el("loginBtn").addEventListener("click",login);el("signupBtn").addEventListener("click",signup);el("logoutBtn").addEventListener("click",logout);el("listingForm").addEventListener("submit",submitListing);
+el("showForm").addEventListener("click",()=>{el("formWrap").classList.toggle("hidden");el("formWrap").scrollIntoView({behavior:"smooth"});if(!user)msg("listingStatus","Log in below before submitting a listing.")});
+el("cancelForm").addEventListener("click",()=>el("formWrap").classList.add("hidden"));
+el("searchForm").addEventListener("submit",e=>{e.preventDefault();document.querySelector("#marketplace").scrollIntoView({behavior:"smooth"});listings(el("siteSearch").value.trim())});
+if(window.supabase&& !SUPABASE_PUBLISHABLE_KEY.includes("PASTE_YOUR")){db=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLISHABLE_KEY);account();listings();db.auth.onAuthStateChange(()=>account())}
+else{msg("authStatus","Supabase is not connected yet. Add your publishable key in this file.");el("marketListings").innerHTML='<div class="empty">Connect Supabase to activate marketplace listings.</div>'}
 </script>
-<section style="padding:30px 5%;max-width:500px;margin:auto">
-<h2>Join ZUNO</h2>
-<p>Create an account or log in.</p>
-
-<input id="email" type="email" placeholder="Your email"
-style="width:100%;padding:14px;margin:8px 0">
-
-<input id="password" type="password" placeholder="Password"
-style="width:100%;padding:14px;margin:8px 0">
-
-<button onclick="signup()">Create account</button>
-<button onclick="login()">Log in</button>
-
-<p id="message"></p>
-</section>
-
-<script>
-async function signup(){
-  const email = document.getElementById('email').value;
-  const password = document.getElementById('password').value;
-  const {error} = await zunoSupabase.auth.signUp({email,password});
-  document.getElementById('message').textContent =
-    error ? error.message : 'Check your email to confirm your account.';
-}
-
-async function login(){
-  const email = document.getElementById('email').value;
-  const password = document.getElementById('password').value;
-  const {error} = await zunoSupabase.auth.signInWithPassword({email,password});
-  document.getElementById('message').textContent =
-    error ? error.message : 'Welcome back to ZUNO!';
-}
-</script>
-</body>
-</html>
+</body></html>
