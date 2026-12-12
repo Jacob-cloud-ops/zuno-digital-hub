@@ -133,19 +133,19 @@ style="width:100%;padding:14px;margin:8px 0">
 
 <script>
 async function signup(){
- const email=document.getElementById('email').value;
- const password=document.getElementById('password').value;
- const {error}=await zunoSupabase.auth.signUp({email,password});
- document.getElementById('message').textContent=
- error ? error.message : 'Check your email to confirm your account.';
+  const email = document.getElementById('email').value;
+  const password = document.getElementById('password').value;
+  const {error} = await zunoSupabase.auth.signUp({email,password});
+  document.getElementById('message').textContent =
+    error ? error.message : 'Check your email to confirm your account.';
 }
 
 async function login(){
- const email=document.getElementById('email').value;
- const password=document.getElementById('password').value;
- const {error}=await zunoSupabase.auth.signInWithPassword({email,password});
- document.getElementById('message').textContent=
- error ? error.message : 'Welcome back to ZUNO!';
+  const email = document.getElementById('email').value;
+  const password = document.getElementById('password').value;
+  const {error} = await zunoSupabase.auth.signInWithPassword({email,password});
+  document.getElementById('message').textContent =
+    error ? error.message : 'Welcome back to ZUNO!';
 }
 </script>
 </body>
